@@ -1,13 +1,15 @@
-###
 
-<h1>Hey, I'm Abiral! 👋</h1>
-<p>
-  I am currently a final-year student pursuing a Bachelor of Engineering in Computer Engineering. I have a strong
-interest in technology, driven by my desire to tackle challenging problems and discover emerging technologies.
+
+
+<h1 align="left">Hi, I'm Abiral 👋</h1>
+
+<img align="right" width="300" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9d0fd0c4-5c7f-4122-b884-64a1e1685d2d" />
+
+<p align="left">
+  I am passionate about building softwares, learning how they work and their architecture.
 </p>
-<hr>
 
-###
+
 
 <h2>💻 My Tech Stack: </h2>
 <div data-importer="techs" align="center">
@@ -40,17 +42,11 @@ interest in technology, driven by my desire to tackle challenging problems and d
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="60" alt="github logo"  />
 </div>
 
-###
-
-<div data-importer="stats" align="center">
+<!-- <h2>💻 Git Activities: </h2> -->
+<!-- <div data-importer="stats" align="center">
   <img src="https://streak-stats.demolab.com?user=abiral-rajbhandari&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-</div>
-
-###
-
-###
-
-<picture>
+</div> -->
+<!-- <picture>
   <source
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/abiral-rajbhandari/abiral-rajbhandari/output/pacman-contribution-graph-dark.svg">
@@ -60,15 +56,13 @@ interest in technology, driven by my desire to tackle challenging problems and d
   <img
     alt="Pacman Contribution Graph"
     src="https://raw.githubusercontent.com/abiral-rajbhandari/abiral-rajbhandari/output/pacman-contribution-graph.svg">
-</picture>
+</picture> -->
 
 ###
-
-<p align="center">
+<!-- <p align="center">
   <img src="https://i.imgflip.com/65efzo.gif"
        width="300"
        alt="Animated GIF">
-</p>
+</p> -->
 
-###
 
