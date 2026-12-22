@@ -1,7 +1,15 @@
-<h1 data-importer="text" align="center">Hey 👋What's Up?</h1>
+###
+
+<h1>Hey, I'm Abiral! 👋</h1>
+<p>
+  I am currently a final-year student pursuing a Bachelor of Engineering in Computer Engineering. I have a strong
+interest in technology, driven by my desire to tackle challenging problems and discover emerging technologies.
+</p>
+<hr>
 
 ###
 
+<h2>💻 My Tech Stack: </h2>
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
   <img width="12" />
@@ -34,18 +42,33 @@
 
 ###
 
-<div data-importer="socials" align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=dev.to&logo=dev.to&label=&color=0A0A0A&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="devto logo"  />
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=abiral-rajbhandari&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
 </div>
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=abiral-rajbhandari&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+###
 
-</div>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/abiral-rajbhandari/abiral-rajbhandari/output/pacman-contribution-graph-dark.svg">
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/abiral-rajbhandari/abiral-rajbhandari/output/pacman-contribution-graph.svg">
+  <img
+    alt="Pacman Contribution Graph"
+    src="https://raw.githubusercontent.com/abiral-rajbhandari/abiral-rajbhandari/output/pacman-contribution-graph.svg">
+</picture>
+
+###
+
+<p align="center">
+  <img src="https://i.imgflip.com/65efzo.gif"
+       width="300"
+       alt="Animated GIF">
+</p>
+
+###
 
